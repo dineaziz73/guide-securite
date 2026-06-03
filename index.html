@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Protège ton Argent et tes Données en Ligne — Guide Sécurité Numérique Afrique 2026</title>
+
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SJQCEGS8SH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-SJQCEGS8SH');</script>
+
+<!-- Meta Pixel -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','806580201822678');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=806580201822678&ev=PageView&noscript=1"/></noscript>
+
+<!-- Microsoft Clarity -->
+<script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","wyk1nuzfb1");</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"/>
+
+<style>
+:root{
+  --r:#C0392B;--rc:#E74C3C;--rp:#FDEDEC;
+  --b:#1A3A5C;--bc:#2E5F8A;--bp:#E8F0F8;
+  --g:#1E6B3C;--gp:#E8F5EE;
+  --or:#C8761E;--orp:#FDF0E3;
+  --v:#5B2D8A;--vp:#EDE8F5;
+  --n:#0A1520;--gr:#3A5068;--bg:#F5F8FC;--w:#fff;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--n);overflow-x:hidden;}
+
+.topbar{background:var(--r);padding:10px 20px;text-align:center;font-size:13px;font-weight:700;color:rgba(255,255,255,.92);position:sticky;top:0;z-index:200;display:flex;align-items:center;justify-content:center;gap:8px;}
+.topbar .dot{width:8px;height:8px;background:#fff;border-radius:50%;animation:blink 1.5s infinite;flex-shrink:0;}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+
+.hero{background:linear-gradient(160deg,#050D18 0%,#0A1520 60%,#050D18 100%);padding:72px 20px 60px;position:relative;overflow:hidden;}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 5% 95%,rgba(192,57,43,.25) 0%,transparent 50%),radial-gradient(ellipse at 95% 5%,rgba(26,58,92,.3) 0%,transparent 50%);pointer-events:none;}
+/* Grille de points tech */
+.hero::after{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.04) 1px,transparent 1px);background-size:28px 28px;pointer-events:none;}
+.hero-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 390px;gap:48px;align-items:center;position:relative;z-index:1;}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(192,57,43,.15);border:1px solid rgba(192,57,43,.4);border-radius:100px;padding:6px 16px;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#FF8A80;margin-bottom:22px;}
+.hero-title{font-family:'Playfair Display',serif;font-size:clamp(28px,4vw,50px);font-weight:900;color:#fff;line-height:1.1;margin-bottom:18px;}
+.hero-title em{font-style:italic;color:#FF6B6B;}
+.hero-sub{font-size:clamp(15px,1.6vw,17px);color:rgba(255,255,255,.6);line-height:1.8;margin-bottom:30px;}
+.hero-sub strong{color:rgba(255,255,255,.9);}
+.hero-proof{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px;}
+.hp{display:flex;align-items:center;gap:7px;font-size:13px;color:rgba(255,255,255,.6);}
+.hp-tick{width:18px;height:18px;background:rgba(30,107,60,.3);border:1px solid var(--g);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:9px;color:#7DCEA0;flex-shrink:0;}
+.hero-ctas{display:flex;flex-direction:column;gap:11px;}
+.btn-main{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:linear-gradient(135deg,var(--r),var(--rc),var(--r));background-size:200% auto;color:#fff;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:16px;padding:19px 40px;border-radius:12px;border:none;cursor:pointer;text-decoration:none;transition:all .3s;box-shadow:0 8px 30px rgba(192,57,43,.4);width:fit-content;position:relative;overflow:hidden;animation:shine 3s linear infinite;}
+.btn-main::before{content:'';position:absolute;top:-50%;left:-60%;width:40%;height:200%;background:rgba(255,255,255,.18);transform:skewX(-20deg);animation:shimmer 3s ease infinite;}
+@keyframes shimmer{0%{left:-60%;opacity:0}20%{opacity:1}40%{left:130%;opacity:0}100%{left:130%;opacity:0}}
+@keyframes shine{0%{background-position:0 center}100%{background-position:200% center}}
+.btn-main:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 16px 46px rgba(192,57,43,.55);}
+.btn-ghost{display:inline-flex;align-items:center;gap:7px;color:rgba(255,255,255,.45);font-size:14px;font-weight:600;text-decoration:none;transition:all .3s;width:fit-content;padding:9px 18px;border-radius:8px;border:1px solid rgba(255,255,255,.12);}
+.btn-ghost:hover{color:#FF8A80;border-color:rgba(192,57,43,.3);}
+.hero-note{font-size:12px;color:rgba(255,255,255,.28);display:flex;align-items:center;gap:5px;margin-top:5px;}
+
+/* MOCKUP */
+.doc-mockup{position:relative;}
+.doc-cover{background:linear-gradient(155deg,#0A1520 0%,#050D18 100%);border-radius:4px 16px 16px 4px;padding:28px 24px;box-shadow:-8px 10px 0 rgba(0,0,0,.5),0 32px 80px rgba(0,0,0,.6),inset 4px 0 0 rgba(192,57,43,.4);position:relative;overflow:hidden;min-height:310px;display:flex;flex-direction:column;}
+.doc-cover::before{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.025) 1px,transparent 1px);background-size:18px 18px;}
+.doc-cover::after{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--r),var(--b));}
+.doc-badge{display:inline-block;background:var(--r);color:#fff;font-size:8px;font-weight:800;letter-spacing:1.5px;padding:4px 10px;border-radius:4px;text-transform:uppercase;margin-bottom:14px;width:fit-content;position:relative;z-index:1;}
+.doc-icon{font-size:38px;margin-bottom:12px;position:relative;z-index:1;}
+.doc-title{font-family:'Playfair Display',serif;font-size:17px;font-weight:900;color:#fff;line-height:1.2;margin-bottom:5px;position:relative;z-index:1;}
+.doc-sub{font-size:10px;color:#FF8A80;font-weight:700;margin-bottom:auto;position:relative;z-index:1;}
+.doc-lines{margin-top:14px;display:flex;flex-direction:column;gap:5px;position:relative;z-index:1;}
+.dl{height:5px;border-radius:3px;background:rgba(255,255,255,.08);}
+.dl.r{background:rgba(192,57,43,.4);width:70%;}
+.dl.b{background:rgba(26,58,92,.5);width:50%;}
+.dl.g{background:rgba(30,107,60,.3);width:80%;}
+.doc-pills{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px;position:relative;z-index:1;}
+.doc-pill{background:rgba(255,255,255,.06);border:1px solid rgba(192,57,43,.25);border-radius:100px;padding:3px 8px;font-size:7.5px;color:rgba(255,255,255,.55);font-weight:600;}
+.doc-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:12px;position:relative;z-index:1;}
+.ds{background:rgba(255,255,255,.04);border:1px solid rgba(192,57,43,.15);border-radius:9px;padding:9px 5px;text-align:center;}
+.ds-n{font-family:'Space Mono',monospace;font-size:16px;font-weight:700;color:#FF8A80;line-height:1;display:block;}
+.ds-l{font-size:8px;color:rgba(255,255,255,.35);margin-top:2px;}
+.float-badge{position:absolute;top:-14px;right:-12px;background:var(--g);color:#fff;font-size:9.5px;font-weight:800;padding:8px 12px;border-radius:10px;box-shadow:0 8px 22px rgba(30,107,60,.4);text-align:center;line-height:1.4;animation:wobble 3s 2s ease infinite;z-index:2;}
+@keyframes wobble{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+.hero-mob-mockup{display:none;margin:16px 0 6px;max-width:200px;}
+
+/* GLOBAL */
+.container{max-width:1100px;margin:0 auto;padding:0 20px;}
+section{padding:72px 20px;}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:translateY(0);}
+.sec-eyebrow{display:block;font-size:11px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;color:var(--r);border-left:3px solid var(--r);padding-left:12px;margin-bottom:13px;}
+.sec-title{font-family:'Playfair Display',serif;font-size:clamp(26px,3.5vw,44px);font-weight:900;line-height:1.15;color:var(--n);margin-bottom:13px;}
+.sec-title em{font-style:italic;color:var(--r);}
+.sec-sub{font-size:16px;color:var(--gr);line-height:1.75;max-width:640px;}
+
+/* PROBLÈME */
+.prob-sec{background:var(--n);}
+.prob-sec .sec-eyebrow{color:#FF8A80;border-color:var(--r);}
+.prob-sec .sec-title{color:#fff;}
+.prob-sec .sec-sub{color:rgba(255,255,255,.55);}
+.prob-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:40px;}
+.pc{background:rgba(255,255,255,.04);border:1px solid rgba(192,57,43,.12);border-radius:14px;padding:22px;transition:all .3s;}
+.pc:hover{border-color:rgba(192,57,43,.35);background:rgba(255,255,255,.07);}
+.pc-icon{font-size:28px;margin-bottom:10px;}
+.pc-title{font-weight:700;font-size:14px;color:#fff;margin-bottom:6px;}
+.pc-text{font-size:13px;color:rgba(255,255,255,.5);line-height:1.7;}
+.stat-alerte{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-top:44px;}
+.sa{background:rgba(192,57,43,.1);border:1px solid rgba(192,57,43,.2);border-radius:14px;padding:22px;text-align:center;}
+.sa-val{font-family:'Space Mono',monospace;font-size:38px;font-weight:700;color:#FF6B6B;line-height:1;display:block;margin-bottom:7px;}
+.sa-lbl{font-size:13px;color:rgba(255,255,255,.6);line-height:1.5;}
+
+/* ARNAQUES */
+.arnaques-sec{background:#fff;}
+.arnaques-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:40px;}
+.ac{border-radius:14px;overflow:hidden;border:1px solid #D8E4F0;transition:transform .3s,box-shadow .3s;}
+.ac:hover{transform:translateY(-4px);box-shadow:0 12px 34px rgba(192,57,43,.1);}
+.ac-head{padding:14px 18px;display:flex;align-items:center;gap:10px;}
+.ac-emoji{font-size:22px;}
+.ac-titre{font-size:13.5px;font-weight:800;color:#fff;flex:1;}
+.ac-niv{font-size:10px;font-weight:800;padding:3px 8px;border-radius:100px;background:rgba(0,0,0,.2);color:#fff;white-space:nowrap;}
+.ac-body{padding:14px 18px;background:#fff;}
+.ac-desc{font-size:13px;color:#333;line-height:1.65;margin-bottom:8px;}
+.ac-signal{font-size:12px;color:var(--r);font-weight:700;display:flex;align-items:flex-start;gap:5px;}
+.ac-signal::before{content:'⚠';flex-shrink:0;}
+
+/* SECURITE */
+.secu-sec{background:linear-gradient(160deg,#050D18 0%,#0A1520 100%);color:#fff;}
+.secu-sec .sec-title{color:#fff;}
+.secu-sec .sec-sub{color:rgba(255,255,255,.6);margin:0 auto;}
+.secu-sec .sec-eyebrow{color:#FF8A80;border-color:var(--r);display:inline-block;text-align:left;}
+.steps-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:48px;}
+.step{background:rgba(255,255,255,.05);border:1px solid rgba(192,57,43,.15);border-radius:14px;padding:22px;transition:background .3s;}
+.step:hover{background:rgba(255,255,255,.08);}
+.step-num{font-family:'Space Mono',monospace;font-size:28px;font-weight:700;color:var(--r);line-height:1;margin-bottom:10px;}
+.step-title{font-size:14px;font-weight:800;color:#fff;margin-bottom:6px;}
+.step-desc{font-size:12.5px;color:rgba(255,255,255,.55);line-height:1.65;}
+
+/* CONTENU */
+.content-sec{background:var(--bg);}
+.modules-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px;margin-top:48px;}
+.mod{background:#fff;border-radius:16px;overflow:hidden;border:1px solid #D8E4F0;box-shadow:0 2px 14px rgba(26,58,92,.05);transition:transform .3s,box-shadow .3s;}
+.mod:hover{transform:translateY(-5px);box-shadow:0 14px 40px rgba(192,57,43,.1);}
+.mod-head{padding:15px 18px;display:flex;align-items:center;gap:10px;}
+.mod-num{font-family:'Space Mono',monospace;font-size:11px;font-weight:700;color:#FF8A80;background:rgba(0,0,0,.2);padding:3px 8px;border-radius:5px;flex-shrink:0;}
+.mod-ht{font-size:13.5px;font-weight:700;color:#fff;}
+.mod-body{padding:14px 18px;}
+.mod-item{display:flex;gap:8px;align-items:flex-start;padding:6px 0;border-bottom:1px solid #EAF0F8;font-size:13px;color:#1A2A3A;line-height:1.5;}
+.mod-item:last-child{border-bottom:none;}
+.mod-item::before{content:'✓';color:var(--r);font-weight:800;font-size:11px;flex-shrink:0;margin-top:2px;}
+.bonus-row{display:flex;gap:14px;margin-top:22px;flex-wrap:wrap;}
+.bc{flex:1;min-width:220px;background:var(--n);border-radius:14px;padding:22px;border:1px solid rgba(192,57,43,.2);display:flex;gap:14px;align-items:flex-start;}
+.bc-icon{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;}
+.bc-lbl{font-size:9px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#FF8A80;margin-bottom:4px;}
+.bc-title{font-size:15px;font-weight:800;color:#fff;margin-bottom:3px;}
+.bc-desc{font-size:12px;color:rgba(255,255,255,.5);line-height:1.6;}
+
+/* CHIFFRES */
+.nums-sec{background:#fff;text-align:center;}
+.nums-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;margin-top:48px;}
+.nc{background:var(--bg);border:1px solid #D8E4F0;border-radius:14px;padding:26px 16px;transition:all .3s;}
+.nc:hover{border-color:rgba(192,57,43,.3);background:var(--rp);}
+.nc-val{font-family:'Space Mono',monospace;font-size:42px;font-weight:700;color:var(--r);line-height:1;margin-bottom:7px;display:block;}
+.nc-lbl{font-size:13px;color:var(--gr);line-height:1.5;}
+
+/* TEMOIGNAGES */
+.tems-sec{background:var(--bg);}
+.tems-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px;margin-top:48px;}
+.tem{background:#fff;border-radius:18px;padding:26px;border:1px solid #D8E4F0;position:relative;overflow:hidden;}
+.tem::after{content:'"';position:absolute;top:-8px;right:14px;font-family:'Playfair Display',serif;font-size:88px;color:rgba(192,57,43,.05);line-height:1;}
+.tem-profile{display:flex;gap:11px;align-items:center;margin-bottom:14px;}
+.tem-av{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800;color:#fff;flex-shrink:0;}
+.tem-name{font-weight:800;font-size:14px;color:var(--n);}
+.tem-role{font-size:11px;color:var(--gr);}
+.tem-loc{font-size:11px;color:var(--r);font-weight:700;}
+.tem-stars{color:#C8961E;font-size:14px;margin-bottom:9px;}
+.tem-text{font-size:13.5px;color:#444;line-height:1.75;font-style:italic;}
+.tem-result{margin-top:12px;padding:7px 11px;background:var(--gp);border-radius:7px;font-size:12px;font-weight:700;color:var(--g);}
+
+/* OFFRE */
+.offre-sec{background:#fff;}
+.offre-card{max-width:540px;margin:40px auto 0;background:linear-gradient(160deg,#F8EAEA,#fff);border-radius:22px;padding:36px 32px;border:2px solid var(--r);box-shadow:0 8px 40px rgba(192,57,43,.12);position:relative;}
+.offre-badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--r),var(--rc));color:#fff;font-size:10px;font-weight:800;letter-spacing:1.5px;padding:5px 16px;border-radius:100px;white-space:nowrap;}
+.offre-name{font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--gr);margin:10px 0 8px;}
+.offre-price{display:flex;align-items:baseline;gap:4px;margin-bottom:4px;}
+.offre-amt{font-family:'Space Mono',monospace;font-size:52px;font-weight:700;color:var(--n);line-height:1;}
+.offre-cur{font-size:16px;font-weight:700;color:var(--gr);}
+.offre-save{display:inline-block;background:var(--bp);color:var(--b);font-size:11px;font-weight:700;padding:3px 10px;border-radius:5px;margin-bottom:18px;}
+.offre-div{height:1px;background:#D8E4F0;margin:15px 0;}
+.offre-feats{display:flex;flex-direction:column;gap:10px;margin-bottom:24px;}
+.offre-feat{display:flex;align-items:flex-start;gap:9px;font-size:13.5px;color:#1A2A3A;line-height:1.5;}
+.offre-feat .ck{color:var(--r);font-weight:800;font-size:13px;flex-shrink:0;margin-top:1px;}
+.offre-feat.hl{font-weight:700;color:var(--n);}
+.btn-p{width:100%;display:flex;align-items:center;justify-content:center;gap:8px;padding:17px 22px;border-radius:11px;border:none;cursor:pointer;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:16px;text-decoration:none;transition:all .3s;position:relative;overflow:hidden;background:linear-gradient(135deg,var(--r),var(--rc),var(--r));background-size:200% auto;color:#fff;box-shadow:0 8px 28px rgba(192,57,43,.35);animation:shine 3s linear infinite;}
+.btn-p::before{content:'';position:absolute;top:-50%;left:-60%;width:40%;height:200%;background:rgba(255,255,255,.15);transform:skewX(-20deg);animation:shimmer 3.5s ease infinite;}
+.btn-p:hover{box-shadow:0 16px 44px rgba(192,57,43,.5);transform:translateY(-3px) scale(1.02);}
+.pay-icons{display:flex;justify-content:center;gap:7px;margin-top:11px;flex-wrap:wrap;}
+.pay-pill{background:var(--bg);border:1px solid #D8E4F0;border-radius:6px;padding:4px 11px;font-size:11px;font-weight:700;color:#555;}
+.pay-pill.wave{color:#0059AA;background:#EBF3FF;border-color:#CCDDF5;}
+.pay-pill.orange{color:#CC5500;background:#FFF2EA;border-color:#FFD9B8;}
+.pay-pill.mtn{color:#AA6600;background:#FFF8EE;border-color:#FFE5B0;}
+.timer-block{margin-top:34px;background:var(--n);border-radius:14px;padding:22px 28px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;border:1px solid rgba(192,57,43,.2);}
+.t-icon{font-size:32px;flex-shrink:0;}
+.t-info{flex:1;min-width:160px;}
+.t-title{font-size:15px;font-weight:800;color:#fff;margin-bottom:3px;}
+.t-sub{font-size:12px;color:rgba(255,255,255,.5);line-height:1.6;}
+.t-nums{display:flex;gap:8px;flex-shrink:0;}
+.tn{text-align:center;background:rgba(255,255,255,.06);border-radius:8px;padding:6px 12px;min-width:46px;}
+.tn-n{font-family:'Space Mono',monospace;font-size:20px;font-weight:700;color:#FF8A80;line-height:1;display:block;}
+.tn-l{font-size:9px;color:rgba(255,255,255,.35);font-weight:700;letter-spacing:1px;text-transform:uppercase;}
+
+/* FAQ */
+.faq-sec{background:var(--bg);}
+.faq-list{max-width:740px;margin:48px auto 0;display:flex;flex-direction:column;gap:8px;}
+.faq-item{background:#fff;border-radius:11px;border:1px solid #D8E4F0;overflow:hidden;}
+.faq-q{width:100%;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 20px;background:none;border:none;cursor:pointer;font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;font-weight:700;color:var(--n);text-align:left;transition:color .2s;}
+.faq-q:hover{color:var(--r);}
+.faq-chev{width:24px;height:24px;border-radius:50%;background:var(--rp);display:flex;align-items:center;justify-content:center;color:var(--r);font-size:14px;flex-shrink:0;transition:transform .3s,background .2s;}
+.faq-item.open .faq-chev{transform:rotate(45deg);background:var(--r);color:#fff;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s;font-size:13.5px;color:var(--gr);line-height:1.8;padding:0 20px;}
+.faq-item.open .faq-a{max-height:300px;padding:0 20px 17px;}
+
+/* GARANTIE */
+.garantie{background:var(--g);text-align:center;padding:68px 20px;color:#fff;}
+.g-icon{width:72px;height:72px;border-radius:50%;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.25);display:flex;align-items:center;justify-content:center;font-size:34px;margin:0 auto 18px;}
+.g-title{font-family:'Playfair Display',serif;font-size:clamp(22px,3vw,36px);font-weight:900;margin-bottom:11px;}
+.g-text{font-size:15px;color:rgba(255,255,255,.82);max-width:520px;margin:0 auto;line-height:1.75;}
+
+/* FINAL */
+.final{background:linear-gradient(160deg,#050D18 0%,#0A1520 100%);text-align:center;padding:92px 20px;position:relative;overflow:hidden;}
+.final::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 100%,rgba(192,57,43,.2) 0%,transparent 60%);}
+.final-title{font-family:'Playfair Display',serif;font-size:clamp(26px,5vw,50px);font-weight:900;color:#fff;margin-bottom:16px;position:relative;}
+.final-title span{color:#FF6B6B;}
+.final-sub{font-size:16px;color:rgba(255,255,255,.6);max-width:520px;margin:0 auto 40px;line-height:1.7;position:relative;}
+.final-note{font-size:12px;color:rgba(255,255,255,.28);margin-top:7px;display:flex;align-items:center;gap:5px;justify-content:center;}
+
+footer{background:var(--n);padding:26px 20px;text-align:center;color:rgba(255,255,255,.35);font-size:12px;}
+footer strong{color:#FF8A80;}
+.f-links{display:flex;justify-content:center;gap:20px;margin-top:10px;flex-wrap:wrap;}
+.f-links a{color:rgba(255,255,255,.3);text-decoration:none;font-size:11.5px;transition:color .2s;}
+.f-links a:hover{color:#FF8A80;}
+
+.sticky-mob{display:none;position:fixed;bottom:0;left:0;right:0;background:var(--n);padding:12px 16px;border-top:2px solid var(--r);z-index:99;align-items:center;gap:11px;}
+.sticky-mob strong{display:block;color:#fff;font-size:12.5px;}
+.sticky-mob span{color:#FF8A80;font-size:11px;font-weight:600;}
+.sticky-mob a{flex-shrink:0;margin-left:auto;}
+@media(max-width:640px){.sticky-mob{display:flex;}}
+@media(max-width:900px){.hero-inner{grid-template-columns:1fr;}.hero{padding:30px 20px 44px;}.doc-mockup{display:none;}.hero-mob-mockup{display:block;}}
+@media(max-width:640px){.hero{padding:22px 16px 32px;}.hero-title{font-size:clamp(24px,7vw,32px);}}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="dot"></div>
+  <span>🛡️ Guide Sécurité Numérique 2026 — <strong style="color:#FFD0D0;">3 500 FCFA</strong> · 50+ arnaques recensées · Livraison instantanée</span>
+</div>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="eyebrow">🛡️ Sécurité Numérique Afrique 2026</div>
+      <h1 class="hero-title">
+        Protège ton argent<br/>
+        et tes données<br/>
+        <em>avant qu'on te les vole.</em>
+      </h1>
+      <div class="hero-mob-mockup">
+        <div style="position:relative;display:inline-block;">
+          <div class="float-badge" style="position:absolute;top:-12px;right:-10px;z-index:2;">50+<br/>arnaques<br/>listées 🛡</div>
+          <div class="doc-cover" style="min-height:240px;border-radius:4px 14px 14px 4px;">
+            <div class="doc-badge">Sécurité 2026</div>
+            <div class="doc-icon">🛡️</div>
+            <div class="doc-title">Protège ton Argent et tes Données en Ligne</div>
+            <div class="doc-sub">Learn and Earn — Digital Solution</div>
+            <div class="doc-lines"><div class="dl r"></div><div class="dl b"></div><div class="dl g"></div></div>
+            <div class="doc-pills"><div class="doc-pill">Mobile Money</div><div class="doc-pill">WhatsApp</div><div class="doc-pill">Arnaques</div></div>
+          </div>
+        </div>
+      </div>
+      <p class="hero-sub">Les arnaques numériques font perdre des centaines de milliards de FCFA aux Africains chaque année. <strong>Ce guide te donne les outils pour les reconnaître, les éviter et protéger ta famille</strong> — avant que ça n'arrive.</p>
+      <div class="hero-proof">
+        <div class="hp"><div class="hp-tick">✓</div> 26 pages d'outils pratiques</div>
+        <div class="hp"><div class="hp-tick">✓</div> 12 modules — sécurité + arnaques</div>
+        <div class="hp"><div class="hp-tick">✓</div> 50+ arnaques africaines recensées</div>
+        <div class="hp"><div class="hp-tick">✓</div> Mobile Money, WhatsApp, phishing, crypto</div>
+        <div class="hp"><div class="hp-tick">✓</div> Checklist de sécurité complète à cocher</div>
+        <div class="hp"><div class="hp-tick">✓</div> Que faire si tu as été arnaqué</div>
+        <div class="hp"><div class="hp-tick">✓</div> Protéger ses enfants et ses parents</div>
+      </div>
+      <div class="hero-ctas">
+        <a href="#offre" class="btn-main">🛡️ Je protège mon argent maintenant</a>
+        <a href="#contenu" class="btn-ghost">↓ Voir les 50+ arnaques couvertes</a>
+        <p class="hero-note">🔒 Paiement sécurisé · Livraison instantanée · Garanti 7 jours</p>
+      </div>
+    </div>
+    <div class="doc-mockup">
+      <div style="position:relative;">
+        <div class="float-badge">50+<br/>arnaques<br/>listées 🛡</div>
+        <div class="doc-cover">
+          <div class="doc-badge">Sécurité Numérique 2026</div>
+          <div class="doc-icon">🛡️</div>
+          <div class="doc-title">Protège ton Argent et tes Données en Ligne</div>
+          <div class="doc-sub">Learn and Earn — Digital Solution</div>
+          <div class="doc-lines"><div class="dl r"></div><div class="dl b"></div><div class="dl g"></div><div class="dl r"></div><div class="dl"></div></div>
+          <div class="doc-pills">
+            <div class="doc-pill">Mobile Money</div><div class="doc-pill">WhatsApp</div>
+            <div class="doc-pill">Phishing</div><div class="doc-pill">Crypto</div>
+            <div class="doc-pill">Romance Scam</div><div class="doc-pill">Emploi</div>
+          </div>
+        </div>
+        <div class="doc-stats">
+          <div class="ds"><span class="ds-n">26</span><div class="ds-l">Pages</div></div>
+          <div class="ds"><span class="ds-n">12</span><div class="ds-l">Modules</div></div>
+          <div class="ds"><span class="ds-n">50+</span><div class="ds-l">Arnaques</div></div>
+          <div class="ds"><span class="ds-n">3</span><div class="ds-l">Bonus</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLÈME -->
+<section class="prob-sec">
+  <div class="container">
+    <div class="reveal">
+      <div class="sec-eyebrow">La réalité en 2026</div>
+      <h2 class="sec-title" style="color:#fff;">L'Afrique est devenue<br/><em>la cible préférée des escrocs numériques.</em></h2>
+    </div>
+    <div class="prob-grid reveal">
+      <div class="pc"><div class="pc-icon">📱</div><div class="pc-title">Mobile Money — terrain de chasse</div><div class="pc-text">Wave, Orange Money, MTN MoMo — des millions de transactions par jour. Et des escrocs qui savent exactement comment imiter les notifications, les agents et les confirmations.</div></div>
+      <div class="pc"><div class="pc-icon">💬</div><div class="pc-title">WhatsApp — le piège du quotidien</div><div class="pc-text">Un message d'un "proche" qui a perdu son téléphone. Une chaîne avec un cadeau iPhone. Un recruteur sur un nouveau numéro. Tu connais quelqu'un qui est tombé dans ces pièges.</div></div>
+      <div class="pc"><div class="pc-icon">💔</div><div class="pc-title">Romance scam — les plus dévastateurs</div><div class="pc-text">Des mois de relation construite, de confiance gagnée — puis la demande d'argent. Les victimes perdent parfois des millions FCFA. Et leur dignité avec.</div></div>
+      <div class="pc"><div class="pc-icon">💸</div><div class="pc-title">Cryptos et investissements miracles</div><div class="pc-text">30% par mois garanti. Un mentor qui montre ses gains sur Instagram. Des plateformes qui affichent tes gains mais ne te laissent jamais retirer.</div></div>
+      <div class="pc"><div class="pc-icon">💼</div><div class="pc-title">Fausses offres d'emploi à l'étranger</div><div class="pc-text">Un emploi en France, au Canada, dans le Golfe. Salaire attractif. "Juste des frais de dossier à avancer." L'emploi n'existe pas. Les frais disparaissent.</div></div>
+      <div class="pc"><div class="pc-icon">🎣</div><div class="pc-title">Phishing — les faux sites et emails</div><div class="pc-text">Un SMS qui imite Wave. Un email qui imite ta banque. Un lien qui ressemble à un site officiel — avec une lettre changée dans l'URL. Tes données volées en un clic.</div></div>
+    </div>
+    <div class="stat-alerte reveal">
+      <div class="sa"><span class="sa-val">90%</span><div class="sa-lbl">des victimes n'avaient pas l'information au bon moment — pas parce qu'elles étaient naïves</div></div>
+      <div class="sa"><span class="sa-val">50+</span><div class="sa-lbl">arnaques différentes documentées en Afrique francophone dans ce guide</div></div>
+      <div class="sa"><span class="sa-val">24h</span><div class="sa-lbl">c'est le délai critique pour agir après une arnaque et limiter les dégâts</div></div>
+      <div class="sa"><span class="sa-val">3 500</span><div class="sa-lbl">FCFA — le prix d'une information qui peut t'éviter de perdre des centaines de fois plus</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ARNAQUES LES PLUS COURANTES -->
+<section style="background:#fff;padding:72px 20px;">
+  <div class="container">
+    <div class="reveal" style="text-align:center;">
+      <div class="sec-eyebrow" style="display:inline-block;text-align:left;">Les plus fréquentes</div>
+      <h2 class="sec-title">Les arnaques que tu dois<br/><em>absolument connaître.</em></h2>
+    </div>
+    <div class="arnaques-grid reveal">
+      <div class="ac">
+        <div class="ac-head" style="background:#C0392B;"><div class="ac-emoji">📱</div><div class="ac-titre">Faux agent Mobile Money</div><div class="ac-niv">🔴 Très fréquent</div></div>
+        <div class="ac-body"><div class="ac-desc">Il se fait passer pour un agent Wave/Orange/MTN et te demande ton PIN "pour régler un problème". Ton compte vidé en quelques secondes.</div><div class="ac-signal">Signal : tout inconnu qui te demande ton PIN est un escroc — sans exception.</div></div>
+      </div>
+      <div class="ac">
+        <div class="ac-head" style="background:#C0392B;"><div class="ac-emoji">💬</div><div class="ac-titre">"J'ai perdu mon téléphone"</div><div class="ac-niv">🔴 Très fréquent</div></div>
+        <div class="ac-body"><div class="ac-desc">Un message d'un "proche" depuis un nouveau numéro demandant de l'argent en urgence. Le vrai ami ne sait rien.</div><div class="ac-signal">Signal : toujours appeler l'ancien numéro avant d'envoyer quoi que ce soit.</div></div>
+      </div>
+      <div class="ac">
+        <div class="ac-head" style="background:#C0392B;"><div class="ac-emoji">📋</div><div class="ac-titre">Fausse confirmation paiement</div><div class="ac-niv">🔴 Très fréquent</div></div>
+        <div class="ac-body"><div class="ac-desc">Un SMS qui imite parfaitement une notification Wave/Orange. L'acheteur prétend avoir payé. La marchandise part. L'argent n'existe pas.</div><div class="ac-signal">Signal : vérifier DANS L'APPLICATION — jamais sur un SMS seul.</div></div>
+      </div>
+      <div class="ac">
+        <div class="ac-head" style="background:#E74C3C;"><div class="ac-emoji">💔</div><div class="ac-titre">Romance Scam</div><div class="ac-niv">🔴 Très destructeur</div></div>
+        <div class="ac-body"><div class="ac-desc">Profil attractif, relation sur des mois, déclarations d'amour — puis les demandes d'argent progressives. Militaire, médecin, ingénieur à l'étranger.</div><div class="ac-signal">Signal : refuse toujours un appel vidéo = faux profil.</div></div>
+      </div>
+      <div class="ac">
+        <div class="ac-head" style="background:#C0392B;"><div class="ac-emoji">💸</div><div class="ac-titre">Schéma Ponzi / Pyramide</div><div class="ac-niv">🔴 Très fréquent</div></div>
+        <div class="ac-body"><div class="ac-desc">Rendements garantis de 5-30% par mois. Les premiers sont payés avec l'argent des suivants. Puis tout s'effondre.</div><div class="ac-signal">Signal : aucun investissement ne garantit des rendements fixes.</div></div>
+      </div>
+      <div class="ac">
+        <div class="ac-head" style="background:#C8761E;"><div class="ac-emoji">💼</div><div class="ac-titre">Fausse offre d'emploi à l'étranger</div><div class="ac-niv">🔴 Très fréquent</div></div>
+        <div class="ac-body"><div class="ac-desc">Poste bien payé en Europe ou dans le Golfe. "Juste des frais de dossier/visa." L'emploi n'existe pas. Les frais disparaissent.</div><div class="ac-signal">Signal : un vrai employeur ne fait jamais payer le candidat.</div></div>
+      </div>
+    </div>
+    <div style="margin-top:28px;text-align:center;" class="reveal">
+      <a href="#offre" class="btn-main" style="margin:0 auto;">🛡️ Voir les 50+ arnaques complètes — 3 500 FCFA</a>
+    </div>
+  </div>
+</section>
+
+<!-- SÉCURITÉ EN 10 ÉTAPES -->
+<section class="secu-sec">
+  <div class="container">
+    <div class="reveal" style="text-align:center;">
+      <div class="sec-eyebrow">Ce que tu fais ce soir</div>
+      <h2 class="sec-title" style="color:#fff;">10 actions pour sécuriser<br/><em style="color:#FF6B6B;">ton téléphone maintenant.</em></h2>
+      <p class="sec-sub">Détaillées dans le Module 7 — chacune expliquée étape par étape.</p>
+    </div>
+    <div class="steps-grid reveal">
+      <div class="step"><div class="step-num">01</div><div class="step-title">Code 6+ chiffres + empreinte</div><div class="step-desc">Le schéma de déverrouillage se voit par-dessus l'épaule. Un code robuste avec empreinte ne se devine pas.</div></div>
+      <div class="step"><div class="step-num">02</div><div class="step-title">Chiffrement du stockage</div><div class="step-desc">Si ton téléphone est volé, tes données sont illisibles sans ton code. Paramètres > Sécurité > Chiffrement.</div></div>
+      <div class="step"><div class="step-num">03</div><div class="step-title">2FA sur tous tes comptes</div><div class="step-desc">Email, Mobile Money, Facebook, WhatsApp — même avec ton mot de passe, personne ne peut entrer sans le 2ème facteur.</div></div>
+      <div class="step"><div class="step-num">04</div><div class="step-title">Vérifier les permissions apps</div><div class="step-desc">Une lampe de poche n'a pas besoin de tes contacts. Paramètres > Applications > Permissions — nettoyer maintenant.</div></div>
+      <div class="step"><div class="step-num">05</div><div class="step-title">Activer "Trouver mon appareil"</div><div class="step-desc">Localiser, verrouiller ou effacer à distance si ton téléphone est volé. Google ou iCloud selon ton appareil.</div></div>
+      <div class="step"><div class="step-num">06</div><div class="step-title">Sauvegarde hebdomadaire</div><div class="step-desc">Photos, contacts, documents — Google Drive ou disque externe. Si le téléphone est cassé ou volé, rien n'est perdu.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTENU -->
+<section class="content-sec" id="contenu">
+  <div class="container">
+    <div class="reveal" style="text-align:center;">
+      <div class="sec-eyebrow" style="display:inline-block;text-align:left;">26 pages · 12 modules</div>
+      <h2 class="sec-title">Du Mobile Money<br/><em>aux arnaques amoureuses.</em></h2>
+    </div>
+    <div class="modules-grid reveal">
+      <div class="mod"><div class="mod-head" style="background:linear-gradient(135deg,#C0392B,#E74C3C);"><div class="mod-num">01</div><div class="mod-ht">Arnaques Mobile Money</div></div><div class="mod-body"><div class="mod-item">4 arnaques Wave/Orange/MTN détaillées avec signaux</div><div class="mod-item">Fausse confirmation de paiement — comment se faire avoir</div><div class="mod-item">Les règles d'or Mobile Money à ne jamais violer</div></div></div>
+      <div class="mod"><div class="mod-head" style="background:linear-gradient(135deg,#1A3A5C,#2E5F8A);"><div class="mod-num">02</div><div class="mod-ht">WhatsApp &amp; Réseaux Sociaux</div></div><div class="mod-body"><div class="mod-item">Faux compte d'un proche — comment vérifier en 30 secondes</div><div class="mod-item">Fausses boutiques Facebook/Instagram — les signaux</div><div class="mod-item">Faux travail à domicile — la mécanique exacte</div></div></div>
+      <div class="mod"><div class="mod-head" style="background:linear-gradient(135deg,#5B2D8A,#7B4DB0);"><div class="mod-num">03</div><div class="mod-ht">Phishing — Faux Sites &amp; SMS</div></div><div class="mod-body"><div class="mod-item">8 signes d'un email ou SMS de phishing</div><div class="mod-item">Comment vérifier un site web avant d'entrer tes données</div><div class="mod-item">Tableau des vrais vs faux domaines</div></div></div>
+      <div class="mod"><div class="mod-head" style="background:linear-gradient(135deg,#C8761E,#E8942A);"><div class="mod-num">04</div><div class="mod-ht">Arnaques à l'Emploi</div></div><div class="mod-body"><div class="mod-item">Fausses offres à l'étranger — mécanique et signaux</div><div class="mod-item">Faux recruteurs LinkedIn/Facebook</div><div class="mod-item">La règle absolue : un employeur ne fait jamais payer</div></div></div>
+      <div class="mod"><div class="mod-head" style="background:linear-gradient(135deg,#C0392B,#E74C3C);"><div class="mod-num">05</div><div class="mod-ht">Romance Scam</div></div><div class="mod-body"><div class="mod-item">Le scénario type en 7 étapes — de la rencontre à la perte</div><div class="mod-item">Comment vérifier si un profil est fake en 5 minutes</div><div class="mod-item">Les signaux d'alerte avant la demande d'argent</div></div></div>
+      <div class="mod"><div class="mod-head" style="background:linear-gradient(135deg,#C8761E,#E8942A);"><div class="mod-num">06</div><div class="mod-ht">Investissement &amp; Cryptos</div></div><div class="mod-body"><div class="mod-item">Schéma Ponzi — comment ça fonctionne et comment sortir</div><div class="mod-item">Fausses plateformes de trading — les identifier</div><div class="mod-item">Faux mentors sur les réseaux — les reconnaître</div></div></div>
+      <div class="mod"><div class="mod-head" style="background:linear-gradient(135deg,#1E6B3C,#2E8B57);"><div class="mod-num">07</div><div class="mod-ht">Sécuriser son Téléphone</div></div><div class="mod-body"><div class="mod-item">10 actions à faire maintenant — étape par étape</div><div class="mod-item">Chiffrement, 2FA, permissions, sauvegarde</div><div class="mod-item">Protection SIM — souvent oubliée</div></div></div>
+      <div class="mod"><div class="mod-head" style="background:linear-gradient(135deg,#1A3A5C,#2E5F8A);"><div class="mod-num">08</div><div class="mod-ht">Mots de Passe &amp; Comptes</div></div><div class="mod-body"><div class="mod-item">Ce qu'il ne faut pas faire — tableau complet</div><div class="mod-item">Authentification 2 facteurs — les comptes prioritaires</div><div class="mod-item">Gestionnaire de mots de passe — lequel et comment</div></div></div>
+      <div class="mod"><div class="mod-head" style="background:linear-gradient(135deg,#1E6B3C,#2E8B57);"><div class="mod-num">09</div><div class="mod-ht">Données Personnelles</div></div><div class="mod-body"><div class="mod-item">Tableau de sensibilité de chaque information</div><div class="mod-item">Ce qu'un escroc peut faire avec ton numéro, ta CNI</div><div class="mod-item">Comment partager moins sans s'isoler</div></div></div>
+      <div class="mod"><div class="mod-head" style="background:linear-gradient(135deg,#C8761E,#E8942A);"><div class="mod-num">10</div><div class="mod-ht">Réseaux Sociaux</div></div><div class="mod-body"><div class="mod-item">Paramètres Facebook, WhatsApp, Instagram — lesquels changer</div><div class="mod-item">Confidentialité : qui voit quoi sur ton profil</div><div class="mod-item">Applications connectées — nettoyer maintenant</div></div></div>
+      <div class="mod"><div class="mod-head" style="background:linear-gradient(135deg,#C0392B,#E74C3C);"><div class="mod-num">11</div><div class="mod-ht">Après une Arnaque</div></div><div class="mod-body"><div class="mod-item">8 actions dans les 24 premières heures — dans l'ordre</div><div class="mod-item">Comment contacter le service Mobile Money en urgence</div><div class="mod-item">Porter plainte — les étapes concrètes</div></div></div>
+      <div class="mod"><div class="mod-head" style="background:linear-gradient(135deg,#1E6B3C,#2E8B57);"><div class="mod-num">12</div><div class="mod-ht">Protéger sa Famille</div></div><div class="mod-body"><div class="mod-item">Enfants sur internet — ce qu'il faut enseigner</div><div class="mod-item">Parents et grands-parents — les plus ciblés</div><div class="mod-item">Nouveaux utilisateurs Mobile Money — les accompagner</div></div></div>
+    </div>
+    <div class="bonus-row reveal">
+      <div class="bc"><div class="bc-icon" style="background:rgba(26,58,92,.2);">☑️</div><div><div class="bc-lbl">Bonus 01</div><div class="bc-title">Checklist de Sécurité Complète</div><div class="bc-desc">29 cases à cocher — téléphone, mots de passe, comportement en ligne, famille. Chaque case vide est une vulnérabilité à corriger ce soir.</div></div></div>
+      <div class="bc"><div class="bc-icon" style="background:rgba(192,57,43,.2);">📋</div><div><div class="bc-lbl">Bonus 02</div><div class="bc-title">50+ Arnaques Répertoriées</div><div class="bc-desc">Catalogue complet classé par catégorie avec niveau de danger. Mobile Money, emploi, investissement, phishing, romance — tout est là.</div></div></div>
+      <div class="bc"><div class="bc-icon" style="background:rgba(30,107,60,.2);">💬</div><div><div class="bc-lbl">Bonus 03</div><div class="bc-title">Scripts — Refuser et Signaler</div><div class="bc-desc">Les phrases exactes pour refuser fermement un escroc, aider un proche arnaqué, et signaler aux bonnes instances.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CHIFFRES -->
+<section class="nums-sec">
+  <div class="container">
+    <div class="reveal" style="text-align:center;">
+      <div class="sec-eyebrow" style="display:inline-block;text-align:left;border-color:var(--r);">Ce que ce guide couvre</div>
+      <h2 class="sec-title">Un guide concret.<br/><em>Pas de la théorie.</em></h2>
+    </div>
+    <div class="nums-grid reveal">
+      <div class="nc"><span class="nc-val">50+</span><div class="nc-lbl">Arnaques africaines documentées avec leur mécanique, leurs signaux et les actions à prendre</div></div>
+      <div class="nc"><span class="nc-val">12</span><div class="nc-lbl">Modules couvrant tous les aspects — Mobile Money, réseaux sociaux, cryptos, sécurité téléphone</div></div>
+      <div class="nc"><span class="nc-val">29</span><div class="nc-lbl">Cases de la checklist de sécurité — une par une, avec la procédure exacte pour chacune</div></div>
+      <div class="nc"><span class="nc-val">24h</span><div class="nc-lbl">C'est le délai pour réagir après une arnaque. Le Module 11 te donne les 8 étapes dans l'ordre.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TEMOIGNAGES -->
+<section class="tems-sec">
+  <div class="container">
+    <div class="reveal" style="text-align:center;">
+      <div class="sec-eyebrow" style="display:inline-block;text-align:left;">Témoignages</div>
+      <h2 class="sec-title">Des lecteurs qui ont<br/><em>évité le pire.</em></h2>
+    </div>
+    <div class="tems-grid reveal">
+      <div class="tem">
+        <div class="tem-profile">
+          <div class="tem-av" style="background:#C0392B;">MB</div>
+          <div><div class="tem-name">Moussa Balde</div><div class="tem-role">Commerçant en ligne</div><div class="tem-loc">📍 Conakry, Guinée</div></div>
+        </div>
+        <div class="tem-stars">★★★★★</div>
+        <div class="tem-text">«Un client m'a envoyé un faux SMS Wave pour 85 000 FCFA de marchandise. Avant j'aurais expédié. Après avoir lu le guide j'ai vérifié dans l'app — rien. J'ai évité 85 000 FCFA de perte en 30 secondes.»</div>
+        <div class="tem-result">✅ 85 000 FCFA économisés grâce au Module 01</div>
+      </div>
+      <div class="tem">
+        <div class="tem-profile">
+          <div class="tem-av" style="background:#1A3A5C;">AK</div>
+          <div><div class="tem-name">Aïssatou Kouyaté</div><div class="tem-role">Mère de famille</div><div class="tem-loc">📍 Bamako, Mali</div></div>
+        </div>
+        <div class="tem-stars">★★★★★</div>
+        <div class="tem-text">«Mon frère a reçu un message de "moi" demandant 50 000 FCFA. Il allait payer. J'avais lu le guide la semaine d'avant et je lui avais montré l'arnaque du faux compte. Il a appelé mon vrai numéro — c'était bien un escroc.»</div>
+        <div class="tem-result">💬 50 000 FCFA sauvés · Famille protégée</div>
+      </div>
+      <div class="tem">
+        <div class="tem-profile">
+          <div class="tem-av" style="background:#1E6B3C;">PO</div>
+          <div><div class="tem-name">Paul Ouedraogo</div><div class="tem-role">Étudiant en master</div><div class="tem-loc">📍 Ouagadougou, Burkina</div></div>
+        </div>
+        <div class="tem-stars">★★★★★</div>
+        <div class="tem-text">«J'ai failli investir 200 000 FCFA dans une plateforme crypto qui promettait 20% par semaine. Le Module 6 explique exactement ce schéma. Je l'ai reconnu. J'ai gardé mes 200 000 FCFA.»</div>
+        <div class="tem-result">💰 200 000 FCFA protégés · Arnaque identifiée</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFRE -->
+<section class="offre-sec" id="offre">
+  <div class="container">
+    <div class="reveal" style="text-align:center;">
+      <div class="sec-eyebrow" style="display:inline-block;text-align:left;">L'offre</div>
+      <h2 class="sec-title">3 500 FCFA.<br/><em>Ce que coûte une vraie protection.</em></h2>
+      <p class="sec-sub" style="margin:0 auto;">Moins qu'un repas. Et ça peut t'éviter de perdre des dizaines, voire des centaines de fois plus.</p>
+    </div>
+    <div class="offre-card reveal">
+      <div class="offre-badge">🛡️ Guide Complet — Accès immédiat</div>
+      <div class="offre-name">Sécurité Numérique &amp; Arnaques 2026</div>
+      <div class="offre-price"><span class="offre-amt">3 500</span><span class="offre-cur">FCFA</span></div>
+      <div class="offre-save">Paiement unique · Aucun abonnement · Accès immédiat</div>
+      <div class="offre-div"></div>
+      <div class="offre-feats">
+        <div class="offre-feat hl"><span class="ck">✓</span> Guide complet PDF — 26 pages</div>
+        <div class="offre-feat"><span class="ck">✓</span> 12 modules — Mobile Money, WhatsApp, Phishing, Crypto…</div>
+        <div class="offre-feat"><span class="ck">✓</span> Arnaques Mobile Money — Wave, Orange, MTN</div>
+        <div class="offre-feat"><span class="ck">✓</span> Romance scam — scénario en 7 étapes + comment vérifier</div>
+        <div class="offre-feat"><span class="ck">✓</span> Phishing — 8 signaux + vérification de sites</div>
+        <div class="offre-feat"><span class="ck">✓</span> 10 actions sécurité téléphone étape par étape</div>
+        <div class="offre-feat"><span class="ck">✓</span> Mots de passe et authentification 2 facteurs</div>
+        <div class="offre-feat"><span class="ck">✓</span> Que faire après une arnaque — 8 étapes dans l'ordre</div>
+        <div class="offre-feat"><span class="ck">✓</span> Protéger ses enfants, parents et proches</div>
+        <div class="offre-feat hl"><span class="ck">✓</span> ☑️ Checklist de sécurité complète — 29 cases</div>
+        <div class="offre-feat hl"><span class="ck">✓</span> 📋 Répertoire 50+ arnaques africaines recensées</div>
+        <div class="offre-feat hl"><span class="ck">✓</span> 💬 Scripts pour refuser et signaler</div>
+        <div class="offre-feat"><span class="ck">✓</span> Livraison instantanée — WhatsApp ou email</div>
+        <div class="offre-feat"><span class="ck">✓</span> Garanti 7 jours satisfait ou remboursé</div>
+      </div>
+      <a href="https://shop.learn-and-earn.site/prd_gew6j7b9/checkout" class="btn-p">🛡️ Je protège mon argent — 3 500 FCFA →</a>
+      <div class="pay-icons">
+        <span class="pay-pill wave">Wave</span>
+        <span class="pay-pill orange">Orange Money</span>
+        <span class="pay-pill mtn">MTN Money</span>
+      </div>
+    </div>
+    <div class="timer-block reveal">
+      <div class="t-icon">⏱️</div>
+      <div class="t-info">
+        <div class="t-title">Livraison instantanée — protège-toi ce soir</div>
+        <div class="t-sub">Dès ton paiement confirmé, tu reçois le guide immédiatement. <strong style="color:#FF8A80;">Ce soir tu peux faire la checklist complète de sécurité.</strong></div>
+      </div>
+      <div class="t-nums">
+        <div class="tn"><span class="tn-n" id="th">71</span><div class="tn-l">Heures</div></div>
+        <div class="tn"><span class="tn-n" id="tm">59</span><div class="tn-l">Min</div></div>
+        <div class="tn"><span class="tn-n" id="ts">59</span><div class="tn-l">Sec</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-sec">
+  <div class="container">
+    <div class="reveal" style="text-align:center;">
+      <div class="sec-eyebrow" style="display:inline-block;text-align:left;">Questions fréquentes</div>
+      <h2 class="sec-title">Tu hésites ?<br/><em>Voilà les réponses.</em></h2>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Ce guide est-il utile si je ne suis pas très technophile ?<div class="faq-chev">+</div></button><div class="faq-a">C'est précisément pour les non-technophiles qu'il a été écrit. Pas de jargon, pas de termes compliqués. Chaque conseil est expliqué avec des exemples concrets tirés de la vie quotidienne africaine. Si tu sais utiliser WhatsApp et Mobile Money, tu peux appliquer tout le guide.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Je me suis déjà fait arnaquer une fois. Ce guide peut m'aider ?<div class="faq-chev">+</div></button><div class="faq-a">Oui — et le Module 11 est spécifiquement pour toi. Il explique les 8 étapes à faire dans les 24 premières heures après une arnaque pour limiter les dégâts. Et comprendre comment ça a fonctionné te protège pour la suite.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Les arnaques évoluent vite. Ce guide sera-t-il encore valide dans 1 an ?<div class="faq-chev">+</div></button><div class="faq-a">Les mécaniques de fond ne changent pas : urgence artificielle, demande de code, fausse identité, trop beau pour être vrai. Les techniques changent d'habillage mais le principe reste le même. Comprendre la mécanique protège contre les variantes aussi.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Puis-je le partager avec mes parents qui ne savent pas bien lire le français ?<div class="faq-chev">+</div></button><div class="faq-a">Le guide est écrit en français simple et accessible. Pour tes parents, le mieux est de lire les sections clés avec eux et de leur montrer concrètement les actions sur leur téléphone. Le Module 12 a une section dédiée aux parents et grands-parents.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Comment je reçois le guide ?<div class="faq-chev">+</div></button><div class="faq-a">Livraison instantanée dès confirmation du paiement — par WhatsApp ou email selon ta préférence. En moins de 5 minutes le guide est entre tes mains.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- GARANTIE -->
+<section class="garantie">
+  <div class="container">
+    <div class="g-icon">🛡️</div>
+    <h2 class="g-title">Garantie 7 jours — Zéro risque</h2>
+    <p class="g-text">Tu lis le guide, tu fais la checklist. Si tu estimes qu'il ne vaut pas ce que tu as payé, un message suffit et tu es remboursé(e) intégralement. Aucune question.</p>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="final">
+  <h2 class="final-title">Les escrocs comptent<br/>sur ton ignorance.<br/><span>Prive-les de leur avantage.</span></h2>
+  <p class="final-sub">3 500 FCFA pour ne jamais être la prochaine victime. Et pour protéger ta famille.</p>
+  <div style="display:flex;flex-direction:column;align-items:center;gap:11px;position:relative;">
+    <a href="https://shop.learn-and-earn.site/prd_gew6j7b9/checkout" class="btn-main" style="font-size:17px;padding:21px 50px;">🛡️ Je protège mon argent maintenant — 3 500 FCFA</a>
+    <p class="final-note">🔒 Paiement sécurisé · Livraison instantanée · Garanti 7 jours</p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>© 2026 <strong>Learn and Earn — Digital Solution</strong>. Tous droits réservés.</p>
+    <p style="margin-top:5px;font-size:11px;">Ce guide est à titre informatif. En cas de fraude, contacter les autorités compétentes de votre pays.</p>
+    <div class="f-links"><a href="#">Politique de confidentialité</a><a href="#">Conditions générales</a><a href="#">Contact</a></div>
+  </div>
+</footer>
+
+<div class="sticky-mob">
+  <div>
+    <strong>Guide Sécurité Numérique 2026</strong>
+    <span>3 500 FCFA · 26 pages · 50+ arnaques</span>
+  </div>
+  <a href="https://shop.learn-and-earn.site/prd_gew6j7b9/checkout" class="btn-main" style="font-size:12px;padding:11px 16px;white-space:nowrap;">Commander →</a>
+</div>
+
+<script>
+(function(){let t=72*3600-1;const h=document.getElementById('th'),m=document.getElementById('tm'),s=document.getElementById('ts');setInterval(()=>{if(t<=0)return;t--;h.textContent=String(Math.floor(t/3600)).padStart(2,'0');m.textContent=String(Math.floor((t%3600)/60)).padStart(2,'0');s.textContent=String(t%60).padStart(2,'0');},1000);})();
+function toggleFaq(btn){const item=btn.parentElement;const isOpen=item.classList.contains('open');document.querySelectorAll('.faq-item.open').forEach(i=>i.classList.remove('open'));if(!isOpen)item.classList.add('open');}
+const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');obs.unobserve(e.target);}});},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});}});});
+</script>
+
+<!-- SOCIAL PROOF POPUP -->
+<style>
+#sp-popup{position:fixed;bottom:90px;left:24px;z-index:9999;max-width:320px;min-width:280px;background:#fff;border-radius:16px;box-shadow:0 8px 40px rgba(0,0,0,.14);display:flex;align-items:center;gap:12px;padding:14px 16px;border-left:4px solid #C0392B;transform:translateX(-120%);opacity:0;transition:transform .45s cubic-bezier(.34,1.56,.64,1),opacity .35s ease;font-family:'Plus Jakarta Sans',sans-serif;pointer-events:none;}
+#sp-popup.sp-v{transform:translateX(0);opacity:1;pointer-events:auto;}
+#sp-popup.sp-h{transform:translateX(-120%);opacity:0;transition:transform .35s ease-in,opacity .28s ease-in;}
+.sp-av{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800;color:#fff;flex-shrink:0;position:relative;}
+.sp-af{position:absolute;bottom:-2px;right:-2px;font-size:13px;background:#fff;border-radius:50%;width:17px;height:17px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,.15);}
+.sp-c{flex:1;min-width:0;}
+.sp-n{font-size:13px;font-weight:800;color:#0A1520;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:2px;}
+.sp-a{font-size:12px;color:#444;line-height:1.4;}
+.sp-pre{font-weight:700;color:#C0392B;background:#FDEDEC;padding:1px 6px;border-radius:4px;font-size:11px;}
+.sp-t{font-size:11px;color:#999;margin-top:3px;display:flex;align-items:center;gap:4px;}
+.sp-t::before{content:'';width:6px;height:6px;border-radius:50%;background:#2ecc71;display:inline-block;animation:sp-p 1.8s infinite;}
+@keyframes sp-p{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(1.3)}}
+.sp-bg{position:absolute;top:-8px;right:-8px;background:#1E6B3C;color:#fff;font-size:9px;font-weight:800;padding:2px 7px;border-radius:8px;letter-spacing:.5px;text-transform:uppercase;white-space:nowrap;}
+.sp-x{position:absolute;top:8px;right:10px;background:none;border:none;color:#ccc;font-size:14px;cursor:pointer;line-height:1;padding:2px;}
+.sp-prog{position:absolute;bottom:0;left:0;height:3px;background:linear-gradient(90deg,#C0392B,#E74C3C);border-radius:0 0 0 16px;width:100%;transform-origin:left;animation:sp-pg 10s linear;}
+@keyframes sp-pg{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+@media(max-width:640px){#sp-popup{bottom:90px;left:12px;max-width:260px;min-width:unset;padding:10px 12px;gap:9px;}}
+</style>
+<div id="sp-popup" role="alert" aria-live="polite">
+  <div class="sp-av" id="sp-av">MB</div>
+  <div class="sp-c">
+    <div class="sp-n" id="sp-nm">Moussa Balde</div>
+    <div class="sp-a" id="sp-ac">a achet&#233; le <span class="sp-pre">Guide S&#233;curit&#233;</span></div>
+    <div class="sp-t" id="sp-tm">il y a 4 minutes</div>
+  </div>
+  <div class="sp-bg">Achat v&#233;rifi&#233;</div>
+  <button class="sp-x" onclick="spClose()" aria-label="Fermer">&#10005;</button>
+  <div class="sp-prog" id="sp-pg"></div>
+</div>
+<script>
+(function(){
+  var proofs=[
+    {name:"Moussa Balde",       flag:"\uD83C\uDDEC\uD83C\uDDF3",ini:"MB",time:"4 minutes"},
+    {name:"Aissatou Kouyate",   flag:"\uD83C\uDDF2\uD83C\uDDF1",ini:"AK",time:"11 minutes"},
+    {name:"Paul Ouedraogo",     flag:"\uD83C\uDDE7\uD83C\uDDEB",ini:"PO",time:"18 minutes"},
+    {name:"Fatou Diallo",       flag:"\uD83C\uDDF8\uD83C\uDDF3",ini:"FD",time:"25 minutes"},
+    {name:"Ibrahim Traore",     flag:"\uD83C\uDDE7\uD83C\uDDEB",ini:"IT",time:"33 minutes"},
+    {name:"Mariam Coulibaly",   flag:"\uD83C\uDDF2\uD83C\uDDF1",ini:"MC",time:"41 minutes"},
+    {name:"Cheikh Diop",        flag:"\uD83C\uDDF8\uD83C\uDDF3",ini:"CD",time:"49 minutes"},
+    {name:"Aminata Sylla",      flag:"\uD83C\uDDEC\uD83C\uDDF3",ini:"AS",time:"57 minutes"},
+    {name:"Seydou Kone",        flag:"\uD83C\uDDE8\uD83C\uDDEE",ini:"SK",time:"1h 06 min"},
+    {name:"Rokhaya Ndiaye",     flag:"\uD83C\uDDF8\uD83C\uDDF3",ini:"RN",time:"1h 14 min"},
+    {name:"Olivier Zongo",      flag:"\uD83C\uDDE7\uD83C\uDDEB",ini:"OZ",time:"1h 22 min"},
+    {name:"Kadiatou Barry",     flag:"\uD83C\uDDEC\uD83C\uDDF3",ini:"KB",time:"1h 31 min"},
+    {name:"Boubacar Camara",    flag:"\uD83C\uDDF8\uD83C\uDDF3",ini:"BC",time:"1h 39 min"},
+    {name:"Nana Adjoua",        flag:"\uD83C\uDDE8\uD83C\uDDEE",ini:"NA",time:"1h 47 min"},
+    {name:"Issouf Sawadogo",    flag:"\uD83C\uDDE7\uD83C\uDDEB",ini:"IS",time:"1h 55 min"},
+  ];
+  var avColors=["C0392B","1A3A5C","1E6B3C","C8761E","5B2D8A","E74C3C","2E5F8A"];
+  var idx=0,closed=false,timer=null,sw=null;
+  function show(i){if(closed)return;var p=proofs[i%proofs.length];var pop=document.getElementById("sp-popup");var av=document.getElementById("sp-av");av.textContent=p.ini;av.style.background="#"+avColors[i%avColors.length];var fl=av.querySelector(".sp-af");if(!fl){fl=document.createElement("span");fl.className="sp-af";av.appendChild(fl);}fl.textContent=p.flag;document.getElementById("sp-nm").textContent=p.name;document.getElementById("sp-ac").innerHTML="a achet\u00e9 le <span class=\"sp-pre\">Guide S\u00e9curit\u00e9</span>";document.getElementById("sp-tm").textContent="il y a "+p.time;var pg=document.getElementById("sp-pg");pg.style.animation="none";pg.offsetHeight;pg.style.animation="sp-pg 10s linear";pop.classList.remove("sp-h");pop.classList.add("sp-v");}
+  function cycle(){if(closed)return;document.getElementById("sp-popup").classList.add("sp-h");document.getElementById("sp-popup").classList.remove("sp-v");sw=setTimeout(function(){if(closed)return;idx=(idx+1)%proofs.length;show(idx);},600);}
+  window.spClose=function(){closed=true;clearInterval(timer);clearTimeout(sw);document.getElementById("sp-popup").classList.add("sp-h");document.getElementById("sp-popup").classList.remove("sp-v");};
+  setTimeout(function(){idx=Math.floor(Math.random()*proofs.length);show(idx);timer=setInterval(cycle,10000);},3000);
+})();
+</script>
+
+<!-- ASSISTANT IA -->
+<style>
+#ai-fab{position:fixed;bottom:90px;right:24px;width:56px;height:56px;background:linear-gradient(135deg,#C0392B,#E74C3C);border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 8px 28px rgba(192,57,43,.45);z-index:1000;border:none;transition:transform .2s;animation:ai-p 2.5s 4s ease infinite;}
+@keyframes ai-p{0%,100%{box-shadow:0 8px 28px rgba(192,57,43,.45)}50%{box-shadow:0 8px 44px rgba(231,76,60,.7)}}
+#ai-fab:hover{transform:scale(1.1);}
+#ai-fab svg{width:26px;height:26px;fill:#fff;}
+#ai-lbl{position:fixed;bottom:154px;right:24px;background:#C0392B;color:#fff;font-family:'Plus Jakarta Sans',sans-serif;font-size:12px;font-weight:700;padding:6px 13px;border-radius:20px;z-index:1000;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.15);pointer-events:none;animation:fadeInL .5s 4.5s both;}
+@keyframes fadeInL{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+#ai-lbl::after{content:"";position:absolute;bottom:-6px;right:18px;border:6px solid transparent;border-top-color:#C0392B;border-bottom:none;}
+#ai-win{position:fixed;bottom:90px;right:24px;width:352px;max-height:555px;background:#fff;border-radius:20px;box-shadow:0 24px 72px rgba(0,0,0,.18);z-index:1001;display:none;flex-direction:column;overflow:hidden;border:1px solid #D8E4F0;font-family:'Plus Jakarta Sans',sans-serif;}
+#ai-win.open{display:flex;animation:slideUp .3s ease;}
+@keyframes slideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.ai-hdr{background:linear-gradient(135deg,#C0392B,#E74C3C);padding:13px 17px;display:flex;align-items:center;gap:11px;flex-shrink:0;}
+.ai-hav{width:37px;height:37px;background:rgba(255,255,255,.18);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;}
+.ai-hn{color:#fff;font-weight:800;font-size:13.5px;}
+.ai-hs{color:rgba(255,255,255,.7);font-size:11px;display:flex;align-items:center;gap:3px;margin-top:2px;}
+.ai-dot{width:6px;height:6px;background:#2ecc71;border-radius:50%;}
+.ai-xb{background:rgba(255,255,255,.14);border:none;cursor:pointer;color:#fff;font-size:15px;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-left:auto;}
+.ai-msgs{flex:1;overflow-y:auto;padding:13px;display:flex;flex-direction:column;gap:11px;background:#F5F8FC;}
+.ai-msg{display:flex;gap:7px;align-items:flex-end;animation:mIn .3s ease;}
+@keyframes mIn{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+.ai-msg.user{flex-direction:row-reverse;}
+.ai-mav{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;font-weight:700;}
+.ai-mav.bot{background:#C0392B;color:#fff;}
+.ai-mav.usr{background:#1A3A5C;color:#fff;}
+.ai-bub{max-width:82%;padding:9px 13px;border-radius:14px;font-size:13px;line-height:1.65;color:#222;}
+.ai-msg.bot .ai-bub{background:#fff;border:1px solid #D8E4F0;border-bottom-left-radius:4px;}
+.ai-msg.user .ai-bub{background:#C0392B;color:#fff;border-bottom-right-radius:4px;}
+.ai-sugg{padding:7px 13px;display:flex;flex-wrap:wrap;gap:5px;background:#F5F8FC;border-top:1px solid #D8E4F0;flex-shrink:0;}
+.ai-sb{background:#fff;border:1.5px solid #C0392B;color:#C0392B;font-family:'Plus Jakarta Sans',sans-serif;font-size:11px;font-weight:700;padding:4px 11px;border-radius:100px;cursor:pointer;transition:all .2s;white-space:nowrap;}
+.ai-sb:hover{background:#C0392B;color:#fff;}
+.ai-inp-a{padding:10px 13px;display:flex;gap:7px;background:#fff;border-top:1px solid #D8E4F0;flex-shrink:0;align-items:center;}
+.ai-inp{flex:1;border:1.5px solid #D8E4F0;border-radius:22px;padding:8px 13px;font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;outline:none;resize:none;max-height:72px;overflow-y:auto;line-height:1.4;transition:border-color .2s;}
+.ai-inp:focus{border-color:#C0392B;}
+.ai-send{width:35px;height:35px;background:linear-gradient(135deg,#C0392B,#E74C3C);border:none;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:transform .2s;}
+.ai-send:hover{transform:scale(1.1);}
+.ai-send svg{width:14px;height:14px;fill:#fff;}
+.ai-ty{display:flex;gap:4px;align-items:center;padding:9px 12px;background:#fff;border:1px solid #D8E4F0;border-radius:14px;border-bottom-left-radius:4px;width:fit-content;}
+.ai-ty span{width:6px;height:6px;background:#C0392B;border-radius:50%;animation:ty 1.2s infinite;opacity:.4;}
+.ai-ty span:nth-child(2){animation-delay:.2s;}
+.ai-ty span:nth-child(3){animation-delay:.4s;}
+@keyframes ty{0%,100%{opacity:.4;transform:translateY(0)}50%{opacity:1;transform:translateY(-4px)}}
+.ai-cta{display:inline-block;padding:6px 13px;border-radius:7px;font-weight:800;font-size:12px;text-decoration:none;margin-top:7px;cursor:pointer;transition:transform .2s;}
+.ai-cta:hover{transform:translateY(-2px);}
+.ai-cta.pre{background:linear-gradient(135deg,#C0392B,#E74C3C);color:#fff;}
+@media(max-width:640px){#ai-win{width:calc(100vw - 28px);right:14px;bottom:80px;}#ai-fab{bottom:80px;right:16px;}#ai-lbl{bottom:146px;right:16px;}}
+</style>
+<div id="ai-lbl">🛡️ Une question ?</div>
+<button id="ai-fab" onclick="toggleAI()" aria-label="Assistant">
+  <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg>
+</button>
+<div id="ai-win">
+  <div class="ai-hdr">
+    <div class="ai-hav">🛡️</div>
+    <div style="flex:1;"><div class="ai-hn">Assistant Sécurité Learn &amp; Earn</div><div class="ai-hs"><div class="ai-dot"></div>En ligne</div></div>
+    <button class="ai-xb" onclick="toggleAI()">&#10005;</button>
+  </div>
+  <div class="ai-msgs" id="ai-msgs"></div>
+  <div class="ai-sugg" id="ai-sugg">
+    <button class="ai-sb" onclick="aiSend(this.textContent)">Arnaques Mobile Money ?</button>
+    <button class="ai-sb" onclick="aiSend(this.textContent)">J’ai été arnaqé(e)</button>
+    <button class="ai-sb" onclick="aiSend(this.textContent)">Sécuriser mon tél ?</button>
+    <button class="ai-sb" onclick="aiSend(this.textContent)">Comment obtenir ?</button>
+  </div>
+  <div class="ai-inp-a">
+    <textarea class="ai-inp" id="ai-inp" placeholder="Pose ta question..." rows="1"></textarea>
+    <button class="ai-send" onclick="aiSendMsg()"><svg viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg></button>
+  </div>
+</div>
+<script>
+(function(){
+  var SL="https://shop.learn-and-earn.site/prd_gew6j7b9/checkout";
+  function norm(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/['\u2019]/g,"");}
+  var KB=[
+    {k:["comment","obtenir","acheter","commander","avoir","payer"],
+     r:"Simple \uD83D\uDE0A<br><br>1\uFE0F\u20E3 Clique sur le bouton commande<br>2\uFE0F\u20E3 Tu paies Wave / Orange / MTN<br>3\uFE0F\u20E3 Tu re\u00e7ois le guide instantan\u00e9ment<br><br><a href='"+SL+"' class='ai-cta pre'>\uD83D\uDEE1\uFE0F Commander \u2014 3 500 FCFA</a>"},
+    {k:["prix","combien","3500","3 500","fcfa","cout","cher"],
+     r:"Le guide est \u00e0 <b>3 500 FCFA</b> \u2014 paiement unique, sans abonnement.<br><br>\uD83D\uDC99 Wave | \uD83D\uDFE0 Orange Money | \uD83D\uDFE1 MTN Money<br><br><a href='"+SL+"' class='ai-cta pre'>\uD83D\uDEE1\uFE0F Commander \u2014 3 500 FCFA</a>"},
+    {k:["mobile money","wave","orange","mtn","pin","code","transfert","virement"],
+     r:"Le Module 01 couvre toutes les arnaques Mobile Money :\uD83D\uDCF1<br><br>\u2705 Faux agent qui demande ton PIN<br>\u2705 Fausse confirmation de paiement par SMS<br>\u2705 Faux gain avec frais de d\u00e9blocage<br>\u2705 SIM swap<br><br><b>R\u00e8gle d\u2019or :</b> ton PIN ne se donne JAMAIS \u2014 m\u00eame \u00e0 un soi-disant agent officiel."},
+    {k:["whatsapp","message","perdu telephone","proche","ami","famille","arnaque message"],
+     r:"Module 02 \u2014 les arnaques WhatsApp les plus fr\u00e9quentes :\uD83D\uDCAC<br><br>\u2705 Faux compte d\u2019un proche \u2014 comment v\u00e9rifier en 30 sec<br>\u2705 Cha\u00eenes avec liens malveillants<br>\u2705 Fausses boutiques Facebook/Instagram<br>\u2705 Faux travail \u00e0 domicile<br><br>Toujours appeler l\u2019ancien num\u00e9ro avant d\u2019envoyer quoi que ce soit."},
+    {k:["arnaque","escroquer","victime","perdu argent","vole","aide","que faire"],
+     r:"Module 11 \u2014 les 8 \u00e9tapes apr\u00e8s une arnaque \uD83C\uDF99\uFE0F<br><br>1\uFE0F\u20E3 Couper tout contact imm\u00e9diatement<br>2\uFE0F\u20E3 Appeler le service client Mobile Money<br>3\uFE0F\u20E3 Changer tous les mots de passe<br>4\uFE0F\u20E3 Documenter les preuves (captures)<br>5\uFE0F\u20E3 Porter plainte<br><br>Agir vite dans les 24 premi\u00e8res heures est crucial."},
+    {k:["securiser","telephone","tel","securite","proteger","hacker","pirater"],
+     r:"Module 07 \u2014 10 actions \u00e0 faire ce soir \uD83D\uDD12<br><br>\u2705 Code 6+ chiffres + empreinte<br>\u2705 Chiffrement du stockage<br>\u2705 Authentification 2 facteurs<br>\u2705 V\u00e9rifier les permissions des apps<br>\u2705 Activer Trouver mon appareil<br>\u2705 Code PIN SIM<br><br>Tout est expliqu\u00e9 \u00e9tape par \u00e9tape dans le guide."},
+    {k:["mot de passe","password","compte","2fa","authentification","double"],
+     r:"Module 08 \u2014 mots de passe et 2FA \uD83D\uDD11<br><br>\u2705 Ne jamais r\u00e9utiliser le m\u00eame mot de passe<br>\u2705 Minimum 12 caract\u00e8res m\u00e9lang\u00e9s<br>\u2705 Activer la 2FA sur email, Mobile Money, Facebook, WhatsApp<br>\u2705 Gestionnaire de mots de passe (Bitwarden gratuit)"},
+    {k:["phishing","faux site","email","sms","lien","cliquer","url"],
+     r:"Module 03 \u2014 phishing et faux sites \uD83C\uDFA3<br><br>\u2705 8 signes d\u2019un email/SMS de phishing<br>\u2705 Comment v\u00e9rifier un site web avant de cliquer<br>\u2705 Les faux domaines courants (wave.com vs w-ave.com)<br><br>R\u00e8gle : survoler le lien AVANT de cliquer. V\u00e9rifier le https et le domaine exact."},
+    {k:["crypto","bitcoin","investissement","trading","rendement","ponzi","pyramide","gain garanti"],
+     r:"Module 06 \u2014 arnaques \u00e0 l\u2019investissement \uD83D\uDCB8<br><br>\u2705 Sch\u00e9ma Ponzi \u2014 comment le reconna\u00eetre<br>\u2705 Fausses plateformes de trading crypto<br>\u2705 Faux mentors sur les r\u00e9seaux<br><br><b>R\u00e8gle absolue :</b> aucun investissement ne garantit des rendements fixes. Si c\u2019est promis \u2014 c\u2019est une arnaque."},
+    {k:["emploi","travail","recrutement","offre","job","salaire","visa travail","etranger"],
+     r:"Module 04 \u2014 arnaques \u00e0 l\u2019emploi \uD83D\uDCBC<br><br>\u2705 Fausse offre d\u2019emploi \u00e0 l\u2019\u00e9tranger avec frais<br>\u2705 Faux recruteur LinkedIn/Facebook<br>\u2705 Formation payante avec garantie d\u2019emploi<br><br><b>Test imm\u00e9diat :</b> si tu dois payer pour travailler \u2014 c\u2019est une arnaque."},
+    {k:["amour","romance","relation","fiancee","militaire","medecin","mari","femme","rencontre"],
+     r:"Module 05 \u2014 romance scam \uD83D\uDC94<br><br>\u2705 Le sc\u00e9nario en 7 \u00e9tapes (de la rencontre \u00e0 la perte)<br>\u2705 Comment v\u00e9rifier si un profil est fake<br>\u2705 Recherche d\u2019image invers\u00e9e sur Google<br>\u2705 Le test infaillible : proposer un appel vid\u00e9o spontan\u00e9"},
+    {k:["enfant","parent","famille","grand-parent","proteger proches","enseigner"],
+     r:"Module 12 \u2014 prot\u00e9ger sa famille \uD83D\uDC68\u200D\uD83D\uDC69\u200D\uD83D\uDC67<br><br>\u2705 Enfants sur internet \u2014 ce qu\u2019il faut leur enseigner<br>\u2705 Parents/grands-parents \u2014 les plus cibl\u00e9s<br>\u2705 Nouveaux utilisateurs Mobile Money<br>\u2705 Devenir le contact de confiance avant tout paiement"},
+    {k:["checklist","liste","v\u00e9rifier","contr\u00f4le"],
+     r:"Le Bonus 01 est une <b>checklist de 29 cases</b> \u2614\uFE0F<br><br>T\u00e9l\u00e9phone \u00b7 mots de passe \u00b7 comportement \u00b7 famille<br><br>Chaque case vide = une vuln\u00e9rabilit\u00e9 \u00e0 corriger ce soir. Tout est expliqu\u00e9 \u00e9tape par \u00e9tape."},
+    {k:["garanti","rembours","risque"],
+     r:"Garantie <b>7 jours satisfait ou rembours\u00e9</b> \uD83D\uDEE1\uFE0F<br><br>Tu lis, tu fais la checklist. Si \u00e7a ne vaut pas 3 500 FCFA \u2014 un message suffit."},
+    {k:["livraison","recevoir","quand","whatsapp","email"],
+     r:"Livraison <b>instantan\u00e9e</b> \u2705<br><br>D\u00e8s ton paiement confirm\u00e9, tu re\u00e7ois le guide par WhatsApp ou email. Moins de 5 minutes."},
+    {k:["bonjour","salut","hello","bonsoir","bonne"],
+     r:"Bonjour ! \uD83D\uDEE1\uFE0F Je suis l\u2019assistant du <b>Guide S\u00e9curit\u00e9 Num\u00e9rique</b>.<br><br>Arnaques Mobile Money, WhatsApp, phishing, crypto, romance scam \u2014 je r\u00e9ponds \u00e0 toutes tes questions. Par quoi tu commences ?"},
+    {k:["merci","super","ok","parfait","bien"],
+     r:"Avec plaisir ! \uD83D\uDE0A<br><br><a href='"+SL+"' class='ai-cta pre'>\uD83D\uDEE1\uFE0F Commander \u2014 3 500 FCFA</a>"},
+    {k:["hesit","pas sur","doute","convainc"],
+     r:"Je comprends \uD83D\uDE0A Voici ce que tu obtiens :<br><br>\u2705 26 pages d\u2019outils pratiques<br>\u2705 50+ arnaques africaines r\u00e9pertori\u00e9es<br>\u2705 Checklist de s\u00e9curit\u00e9 \u00e0 faire ce soir<br>\u2705 Garantie 7 jours \u2014 aucun risque<br>\u2705 3 500 FCFA = moins qu\u2019un repas<br><br><a href='"+SL+"' class='ai-cta pre'>\uD83D\uDEE1\uFE0F Commander \u2014 3 500 FCFA</a>"},
+  ];
+  var FALLBACK="Bonne question \uD83D\uDE0A Le guide couvre tous les aspects de la s\u00e9curit\u00e9 num\u00e9rique et des arnaques en Afrique.<br><br><a href='"+SL+"' class='ai-cta pre'>\uD83D\uDEE1\uFE0F Commander \u2014 3 500 FCFA</a>";
+  var GREET="Bonjour ! \uD83D\uDEE1\uFE0F Je suis l\u2019assistant du <b>Guide S\u00e9curit\u00e9 Num\u00e9rique</b>.<br><br>Mobile Money, WhatsApp, phishing, crypto, romance scam \u2014 je r\u00e9ponds \u00e0 toutes tes questions sur les arnaques et la protection en ligne. Par quoi tu commences ?";
+  function getReply(txt){var low=norm(txt);for(var i=0;i<KB.length;i++)for(var j=0;j<KB[i].k.length;j++)if(low.indexOf(norm(KB[i].k[j]))!==-1)return KB[i].r;return FALLBACK;}
+  var isOpen=false,init=false;
+  window.toggleAI=function(){isOpen=!isOpen;var win=document.getElementById("ai-win");var lbl=document.getElementById("ai-lbl");if(isOpen){win.classList.add("open");if(lbl)lbl.style.display="none";if(!init){init=true;setTimeout(function(){showTy();setTimeout(function(){removeTy();addBot(GREET);},900);},400);}}else{win.classList.remove("open");}};
+  function addBot(html){var msgs=document.getElementById("ai-msgs");var d=document.createElement("div");d.className="ai-msg bot";d.innerHTML="<div class=\"ai-mav bot\">\uD83D\uDEE1\uFE0F</div><div class=\"ai-bub\">"+html+"</div>";msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;}
+  function addUser(txt){var msgs=document.getElementById("ai-msgs");var d=document.createElement("div");d.className="ai-msg user";d.innerHTML="<div class=\"ai-bub\">"+txt+"</div><div class=\"ai-mav usr\">\uD83D\uDC64</div>";msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;}
+  function showTy(){var msgs=document.getElementById("ai-msgs");var d=document.createElement("div");d.className="ai-msg bot";d.id="ai-ty";d.innerHTML="<div class=\"ai-mav bot\">\uD83D\uDEE1\uFE0F</div><div class=\"ai-ty\"><span></span><span></span><span></span></div>";msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;}
+  function removeTy(){var t=document.getElementById("ai-ty");if(t)t.remove();}
+  window.aiSendMsg=function(){var inp=document.getElementById("ai-inp");var txt=inp.value.trim();if(!txt)return;inp.value="";inp.style.height="auto";var sugg=document.getElementById("ai-sugg");if(sugg)sugg.style.display="none";addUser(txt);showTy();setTimeout(function(){removeTy();addBot(getReply(txt));},700+Math.random()*500);};
+  window.aiSend=function(txt){document.getElementById("ai-inp").value=txt;window.aiSendMsg();};
+  document.addEventListener("DOMContentLoaded",function(){var inp=document.getElementById("ai-inp");if(!inp)return;inp.addEventListener("keydown",function(e){if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();window.aiSendMsg();}});inp.addEventListener("input",function(){this.style.height="auto";this.style.height=Math.min(this.scrollHeight,72)+"px";});});
+})();
+</script>
+</body>
+</html>
